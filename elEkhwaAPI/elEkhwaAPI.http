@@ -1,0 +1,6 @@
+@elEkhwaAPI_HostAddress = http://localhost:5129
+
+GET {{elEkhwaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
