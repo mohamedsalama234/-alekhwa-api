@@ -7,6 +7,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
+using Npgsql.EntityFrameworkCore.PostgreSQL;
 
 namespace elEkhwaAPI
 {
@@ -18,7 +19,7 @@ namespace elEkhwaAPI
 
             // 1. DbContext «·√Ê· œ«Ì„«
             builder.Services.AddDbContext<ApplicationDbContext>(options =>
-                options.UseSqlServer(
+                options.UseNpgsql(
                     builder.Configuration.GetConnectionString("DefaultConnection")));
 
             // 2. Identity »⁄œ DbContext „»«‘—…
